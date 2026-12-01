@@ -1,0 +1,121 @@
+﻿customer_id,full_name,gender,county,signup_date
+1,Nyambura Musyoka,Male,Kilifi,1/28/2023
+2,Mwangi Langat,Male,Uasin Gishu,6/30/2023
+3,Njoroge Njoroge,Male,Uasin Gishu,2/25/2023
+4,Chebet Musyoka,Male,Mombasa,8/10/2023
+5,Mutua Kimani,Female,Kilifi,3/13/2023
+6,Chelagat Otieno,Male,Kilifi,1/24/2023
+7,Auma Gichuru,Female,Kilifi,11/14/2023
+8,Chelagat Otieno,Male,Kisumu,10/5/2023
+9,Njoroge Kamau,Female,Mombasa,3/4/2023
+10,Omondi Ochieng,Female,Uasin Gishu,1/21/2023
+11,Kiprop Ochieng,Male,Nyeri,11/28/2023
+12,Auma Mwangi,Female,Nyeri,9/21/2023
+13,Njeri Makau,Male,Meru,10/1/2023
+14,Omondi Langat,Female,Kisumu,3/9/2023
+15,Simiyu Mwangi,Female,Kakamega,5/5/2023
+16,Wambui Sang,Male,Kilifi,11/9/2023
+17,Chebet Wanjala,Female,Kakamega,7/17/2023
+18,Omondi Gichuru,Female,Kakamega,10/8/2023
+19,Wanjiku Barasa,Female,Mombasa,6/8/2023
+20,Njoroge Wanjala,Female,Nyeri,4/7/2023
+21,Wanjiku Njuguna,Male,Mombasa,7/22/2023
+22,Atieno Owuor,Female,Kisumu,6/15/2023
+23,Chebet Onyango,Male,Nairobi,5/26/2023
+24,Atieno Mwangi,Female,Kakamega,3/23/2023
+25,Otieno Musyoka,Female,Kakamega,12/3/2023
+26,Simiyu Ochieng,Male,Kilifi,7/1/2023
+27,Mutua Owuor,Female,Nakuru,3/21/2023
+28,Chebet Gichuru,Female,Meru,12/12/2023
+29,Simiyu Karanja,Female,Kilifi,2/18/2023
+30,Gitau Wekesa,Female,Kiambu,12/29/2023
+31,Mutua Wanjala,Male,Kakamega,1/3/2023
+32,Kibet Wekesa,Female,Kisumu,7/23/2023
+33,Muthoni Ochieng,Female,Kakamega,11/15/2023
+34,Wangari Onyango,Female,Kisumu,12/21/2023
+35,Adhiambo Musyoka,Female,Kilifi,6/30/2023
+36,Wanjiku Karanja,Female,Kakamega,6/14/2023
+37,Kiprop Wanjala,Female,Nakuru,6/3/2023
+38,Kibet Kimani,Male,Kiambu,8/12/2023
+39,Nyambura Gichuru,Male,Uasin Gishu,6/19/2023
+40,Mutua Kamau,Male,Nairobi,4/15/2023
+41,Kibet Karanja,Female,Meru,5/12/2023
+42,Atieno Gichuru,Female,Meru,6/9/2023
+43,Simiyu Langat,Female,Kakamega,9/22/2023
+44,Otieno Gichuru,Female,Kakamega,7/3/2023
+45,Akinyi Mwangi,Male,Kiambu,1/6/2023
+46,Wafula Musyoka,Female,Kilifi,7/29/2023
+47,Kibet Wekesa,Male,Machakos,10/15/2023
+48,Adhiambo Makau,Female,Kajiado,9/7/2023
+49,Simiyu Mwangi,Male,Uasin Gishu,9/29/2023
+50,Wafula Mwangi,Female,Meru,6/12/2023
+51,Kamau Onyango,Female,Meru,3/31/2023
+52,Gitau Njoroge,Female,Meru,8/4/2023
+53,Njoroge Kariuki,Female,Nakuru,4/17/2023
+54,Gitau Sang,Male,Uasin Gishu,1/31/2023
+55,Gitau Otieno,Female,Nairobi,10/19/2023
+56,Omondi Wanjala,Male,Kisumu,1/2/2023
+57,Owino Ochieng,Male,Kilifi,7/23/2023
+58,Chebet Njoroge,Female,Meru,1/16/2023
+59,Auma Wanjala,Male,Nyeri,10/18/2023
+60,Mutua Gichuru,Male,Nakuru,4/12/2023
+61,Njoroge Musyoka,Male,Nairobi,3/22/2023
+62,Achieng Njoroge,Female,Kakamega,2/21/2023
+63,Mutua Otieno,Male,Kilifi,11/10/2023
+64,Nyambura Wekesa,Male,Uasin Gishu,10/24/2023
+65,Kiprop Otieno,Female,Kilifi,5/22/2023
+66,Nasike Sang,Male,Uasin Gishu,2/20/2023
+67,Wangari Gichuru,Female,Nairobi,4/9/2023
+68,Mwangi Kimani,Male,Kakamega,1/28/2023
+69,Muthoni Barasa,Male,Mombasa,1/28/2023
+70,Kiprop Sang,Male,Uasin Gishu,1/23/2023
+71,Nasike Makau,Female,Machakos,1/4/2023
+72,Auma Karanja,Male,Mombasa,11/5/2023
+73,Adhiambo Sang,Male,Machakos,12/13/2023
+74,Adhiambo Karanja,Male,Mombasa,6/8/2023
+75,Kiprop Njoroge,Female,Machakos,2/14/2023
+76,Wanjiku Onyango,Female,Meru,4/6/2023
+77,Kamau Owuor,Female,Uasin Gishu,7/5/2023
+78,Gitau Mwangi,Male,Machakos,7/26/2023
+79,Atieno Barasa,Female,Mombasa,6/29/2023
+80,Omondi Njuguna,Male,Machakos,8/28/2023
+81,Auma Kamau,Female,Nakuru,1/18/2023
+82,Wambui Wekesa,Male,Mombasa,5/4/2023
+83,Atieno Wekesa,Female,Kakamega,5/19/2023
+84,Kiprop Njuguna,Female,Mombasa,5/3/2023
+85,Adhiambo Sang,Male,Kisumu,7/27/2023
+86,Njoroge Kariuki,Male,Kakamega,9/1/2023
+87,Njeri Ruto,Female,Nyeri,12/12/2023
+88,Atieno Barasa,Female,Nyeri,7/8/2023
+89,Chebet Wekesa,Male,Kilifi,9/19/2023
+90,Achieng Wanjala,Female,Kajiado,9/20/2023
+91,Wanjiku Sang,Male,Kisumu,7/17/2023
+92,Adhiambo Mwangi,Male,Mombasa,1/8/2023
+93,Chebet Ochieng,Male,Meru,6/14/2023
+94,Chelagat Musyoka,Female,Mombasa,7/5/2023
+95,Wambui Onyango,Male,Mombasa,2/3/2023
+96,Njeri Kimani,Female,Uasin Gishu,5/28/2023
+97,Nasike Makau,Male,Kisumu,7/26/2023
+98,Wanjiku Njuguna,Female,Machakos,4/1/2023
+99,Akinyi Makau,Male,Machakos,1/13/2023
+100,Gitau Ochieng,Male,Kisumu,6/30/2023
+101,Auma Gichuru,Male,Kajiado,2/28/2023
+102,Otieno Kimani,Male,Nyeri,12/13/2023
+103,Mutua Kariuki,Female,Nakuru,3/24/2023
+104,Simiyu Otieno,Female,Kilifi,7/14/2023
+105,Kiprop Sang,Male,Nyeri,11/23/2023
+106,Wambui Musyoka,Female,Machakos,9/12/2023
+107,Akinyi Sang,Female,Nairobi,12/10/2023
+108,Owino Onyango,Male,Nyeri,2/27/2023
+109,Wambui Otieno,Male,Kilifi,11/7/2023
+110,Otieno Owuor,Male,Uasin Gishu,2/26/2023
+111,Mutua Kimani,Male,Kisumu,2/14/2023
+112,Achieng Njuguna,Female,Kakamega,9/27/2023
+113,Wambui Musyoka,Female,Meru,6/24/2023
+114,Akinyi Kariuki,Female,Kilifi,1/28/2023
+115,Nasike Wekesa,Female,Mombasa,9/20/2023
+116,Wambui Wanjala,Female,Nakuru,1/23/2023
+117,Kiprop Barasa,Female,Mombasa,10/7/2023
+118,Kiprop Njuguna,Female,Machakos,1/31/2023
+119,Chebet Onyango,Male,Nakuru,2/17/2023
+120,Wambui Karanja,Female,Mombasa,12/18/2023
