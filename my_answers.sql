@@ -81,8 +81,9 @@ from customers c
 group by county
 order by no_of_customers desc;
 
+--corrected
 --Q12. What is the total amount of orders for each status?
-select count(order_id) as total_amount_orders, status
+select sum(amount) as total_amount_orders, status
 from orders o 
 group by status;
 
@@ -95,17 +96,20 @@ having count (*)>10
 order by customer_count desc;
 
 
+--corrected the join
 --Q14. Show each order's order_id , product , amount , and the customer's full_name and county .
 
 select order_id, product,amount, full_name, county
 from orders o
-right join customers c on o.customer_id=c.customer_id;
+inner join customers c on o.customer_id=c.customer_id;
 
+
+--corrected the group by
 --Q15. What is the total amount spent by each customer? Show the customer's name and their total, highest spender
 --first.
 
 select full_name,sum(amount)as highest_spender
 from customers c 
 right join orders o on c.customer_id=o.customer_id 
-group by full_name
+group by c.customer_id,c.full_name
 order by highest_spender desc;
